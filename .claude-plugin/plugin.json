@@ -1,0 +1,12 @@
+{
+  "name": "community-manager-agent",
+  "description": "Runs the daily life of an online community (Slack, Discord or a forum): the join funnel, channel pins and topics, the weekly discussion question, ship notes, moderation by severity tier, routing questions to the right team, five weekly health numbers and a weekly digest. Drafts in the host's voice, never sells in the wrong place and never shares a member's words without consent. Use to triage applications, draft community posts, moderate, measure community health, find outside groups or write the weekly digest.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/community-manager-agent",
+  "repository": "https://github.com/bhaweshtibrewal/community-manager-agent",
+  "license": "Apache-2.0",
+  "keywords": ["community", "agent skill", "xtarvrse"]
+}
