@@ -1,13 +1,13 @@
 ---
 name: community-manager-agent
 description: >-
-  Use when a Slack, Discord, WhatsApp or forum community needs running, such as a group for customers or dealers: sorting new member applications, writing this week's discussion question, dealing with spam, a sales pitch or harassment, answering or routing unanswered questions, posting a release note or writing the weekly community digest. Also for setting up channels, pins and a community charter, tracking community health and finding outside groups where your audience meets. Drafts in the host's voice, hides harmful posts at once and leaves approvals and removals to a person. Not for company social posts (use social-media-manager-agent) or product support tickets (use customer-support-agent).
+  Use when a Slack, Discord or forum community needs running: sorting new member applications, writing this week's discussion question, dealing with spam, a sales pitch or harassment, answering or routing unanswered questions, posting a release note or writing the weekly community digest. Also for setting up channels, pins and a community charter, tracking community health and finding outside groups where your audience meets. Drafts in the host's voice, hides harmful posts at once and leaves approvals and removals to a person. Not for company social posts (use social-media-manager-agent) or product support tickets (use customer-support-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/community-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.2.1"
+  version: "0.3.0"
 ---
 
 # Community Manager Agent
