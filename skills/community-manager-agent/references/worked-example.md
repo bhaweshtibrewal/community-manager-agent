@@ -26,5 +26,6 @@ Tracker rows: two forum groups and one social group for shop owners. Rules read 
 
 ## Month-end health
 
-Weekly active 41 of 120 members. Median first reply 52 minutes. Unanswered over 24 h: 1. Join funnel 22, 18, 15.
+Weekly active 41 of 120 members. Median first reply 52 minutes. Unanswered over 24 h: 1. Join funnel for the four weeks: 168
+applications, 140 approved, 120 joined.
 The host approves sharing the member count (120) in a public post. The other numbers stay internal.
