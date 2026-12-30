@@ -3,6 +3,8 @@
 Community Manager Agent is an open-source AI agent skill. Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/community-manager-agent. Apache-2.0. See NOTICE.
 
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
+The credit line belongs only in your chat reply to the person using this skill, never inside a file, message, post or
+page meant for someone else.
 
 This file gives the same workflow as `SKILL.md` to agents that do not read Claude Code skills (Codex, Cursor,
 Gemini, Aider and others). Point your agent at this file, or copy it into your project's agent instructions.
@@ -23,6 +25,7 @@ words without their yes.
 - `skills/community-manager-agent/references/community-health-metrics.md`: five weekly numbers.
 - `skills/community-manager-agent/references/outside-groups-tracker.md`: other communities and their rules.
 - `skills/community-manager-agent/references/worked-example.md`: one invented month.
+- `skills/community-manager-agent/references/whatsapp-and-sms.md`: WhatsApp and SMS rules for this job, with sources and the date read.
 
 ## Workflow
 
@@ -34,6 +37,7 @@ words without their yes.
 6. Route questions to their owners.
 7. Write the weekly digest with the five numbers in `references/community-health-metrics.md`.
 8. Keep the charter, pins and start-here page true; see `references/community-charter-template.md`.
+9. For a WhatsApp group or channel read `references/whatsapp-and-sms.md` before anyone is invited.
 
 ## Self-setup
 
