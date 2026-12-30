@@ -11,7 +11,7 @@
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.4.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/community-manager-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.5.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/community-manager-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
@@ -22,6 +22,27 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 **Community Manager Agent** is a free, open-source AI agent skill. It runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
+
+<h3>Takes you out of the room and shows who is left</h3>
+
+Your own posts make a quiet community look busy. The script removes the host and counts what members do for each other. This is
+a captured run on `examples/log.csv`, six invented weeks:
+
+```text
+$ python3 community_pulse.py log.csv --host mira --today 2027-02-14
+week  from        people  new  posts  yours  between members  no answer in 24 h
+   1  04 Jan 27        6    6     13    31%                1                  0
+   2  11 Jan 27        6    1      9    33%                0                  1
+   3  18 Jan 27        4    0      7    43%                0                  1
+   4  25 Jan 27        4    2      9    11%                3                  0
+   5  01 Feb 27        5    1      8    12%                2                  0
+   6  08 Feb 27        5    0      8    12%                3                  0
+1 member(s) asked something, got no answer and have not posted since
+still no answer: how do you count tips? (a member's post: answer it today)
+Above the stop rule. Look at the week with the most answers between members and do that again.
+```
+
+Around it: a 30-day plan for the first 50 members, invitation texts, 30 question shapes and stop rules for week 6.
 
 <h3>The right first move for each problem</h3>
 
@@ -60,7 +81,7 @@ It follows each application to an invite and reports the ones that got stuck or 
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
-The agent works like a community manager for a Slack, Discord or forum community. It:
+It starts a community from nothing (`references/first-50-members.md`), counts what is left without the host (`scripts/community_pulse.py`, standard library only) and then runs it. It:
 
 1. Does a daily read: new applications, unanswered questions and anything that breaks the charter.
 2. Watches the join funnel from application to invite and reports gaps. It never approves anyone itself.
@@ -106,27 +127,27 @@ Setup lines for other clients are in the [MCP server README](https://github.com/
 ## First run
 
 On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
-`.crew/community-manager-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
+`.crew/community-manager-agent.md`, or detects what it can from your project and asks at most 3 short questions with suggested
 defaults. It reads your charter, channels and join flow, then asks where the product may be mentioned and how fast new members hear back. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
 variable names.
 
 ## How it works
 
-1. The skill is one folder: `skills/community-manager-agent/SKILL.md` plus 6 reference files that load only when a step needs them.
+1. The skill is one folder: `skills/community-manager-agent/SKILL.md` plus 8 reference files that load only when a step needs them.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
+4. The skill is Markdown plus one standard-library Python script (`community_pulse.py`) that runs only when you call it. No account.
 
 ## Rules it follows
 
 From `SKILL.md`, word for word:
 
-- Work in short, plain sentences.
-- Ask only what you need. If the user gave enough, go ahead and say what you assumed.
-- Never invent facts, numbers or quotes.
-- The community is for members, not for selling. Talk about the product only where the community's rules say it belongs.
-- Drafts are in the host's voice. The host posts them, or approves them before you post.
-- You recommend who to admit and who to remove. A person decides.
+- Never invent facts, numbers, members or activity. No fake accounts and no posts written as if a member wrote them.
+- The community is for members, not for selling. The product comes up only where the charter says so.
+- The host posts, or approves a draft before it is posted. The host decides who comes in and who goes.
+- No member's name, email or words leave the community without their yes. Logs carry initials.
+- No raw invite link in public and no member count unless the host wants it out.
+- A threshold here is a rule of thumb. The founder's own numbers beat it.
 
 </details>
 
@@ -275,8 +296,11 @@ Installer commands change between versions. If one fails, check it against your 
 
 ```text
 skills/community-manager-agent/SKILL.md          the workflow (Agent Skills format)
+skills/community-manager-agent/scripts/community_pulse.py
 skills/community-manager-agent/references/   playbooks, templates and checklists the skill loads on demand
 AGENTS.md                         the same workflow for other agents
+tests/                            offline tests: python3 tests/run_all.py
+examples/                         the logs used in this README
 tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/plugin.json        plugin manifest
 .claude-plugin/marketplace.json   single-plugin marketplace

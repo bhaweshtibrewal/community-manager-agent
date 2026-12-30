@@ -2,6 +2,13 @@
 
 All notable changes to Community Manager Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New `references/first-50-members.md`: the test before you open, four invitation texts, 30 days by day, what to do when nobody answers, 30 question shapes with an example each, stop rules and a closing text.
+- New `scripts/community_pulse.py`: takes the host out of a log and shows, week by week, who is left, answers between members, questions with no answer in 24 hours and members who left after silence. It says when the stop rule is met.
+- `SKILL.md` is shorter and starts from an empty or quiet room. Setup is optional.
+- `tests/` and `examples/log.csv` are new. The worked example shows the script on six invented weeks.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.
