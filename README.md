@@ -1,25 +1,80 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Community Manager Agent: Run an online community day to day in the host's voice. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="Community Manager Agent: Run an online community day to day in the host's voice. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Community Manager Agent: AI agent skill for Claude, ChatGPT and Gemini
 
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/community-manager-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/community-manager-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/community-manager-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/community-manager-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/community-manager-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/community-manager-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/community-manager-agent/SKILL.md)
+<h3>The community manager that acts on trouble fast and leaves every removal to you.</h3>
 
-**Works with**
+Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.2.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/community-manager-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
-[Install](#quick-install) · [MCP](#use-it-over-mcp) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+<h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">All 115 AI agents</a></h3>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a member's home address is posted, then it is hidden, saved as evidence and with the host in 20 minutes." width="100%"></picture></p>
 
 </div>
 
 **Community Manager Agent** is a free, open-source AI agent skill. It runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+## What it does
+
+<h3>The right first move for each problem</h3>
+
+<img align="right" src="assets/row-1.svg" alt="The right first move for each problem: quoted from the worked example" width="470">
+
+Spam, rudeness, threats and legal risk each have their own first move and their own person to tell.
+
+<br clear="all">
+
+<h3>Questions people want to answer</h3>
+
+<img align="right" src="assets/row-2.svg" alt="Questions people want to answer: quoted from the worked example" width="470">
+
+The weekly question asks members about their own work and never leads to your product.
+
+<br clear="all">
+
+<h3>Know if the community is healthy</h3>
+
+<img align="right" src="assets/row-3.svg" alt="Know if the community is healthy: quoted from the worked example" width="470">
+
+Five numbers a week with last week beside them, for the host only.
+
+<br clear="all">
+
+<h3>Nobody gets lost on the way in</h3>
+
+<img align="right" src="assets/row-4.svg" alt="Nobody gets lost on the way in: quoted from the worked example" width="470">
+
+It follows each application to an invite and reports the ones that got stuck or went out twice.
+
+<br clear="all">
+
+**What it won't do:** company social posts (use the [Social Media Manager Agent](https://github.com/bhaweshtibrewal/social-media-manager-agent)) or product support tickets (use the [Customer Support Agent](https://github.com/bhaweshtibrewal/customer-support-agent)).
+
+<details>
+<summary><b>Everything it does, in full</b></summary>
+
+The agent works like a community manager for a Slack, Discord or forum community. It:
+
+1. Does a daily read: new applications, unanswered questions and anything that breaks the charter.
+2. Watches the join funnel from application to invite and reports gaps. It never approves anyone itself.
+3. Drafts the weekly discussion question, ship notes, replies and pins in the host's voice.
+4. Moderates by severity tier (spam, conduct, harassment, legal or safety risk), escalates fast and takes every removal to a person.
+5. Routes questions to support, docs, content, privacy or legal owners.
+6. Counts five health numbers each week: active members, first-week posters, time to first reply, unanswered questions and the join funnel.
+7. Keeps a tracker of outside groups where the audience gathers, with each group's rules read before any post.
+8. Writes a weekly digest for the host, with a filled example to copy.
+
+A charter template, the daily and weekly routine, a moderation playbook, health metrics, an outside groups tracker and a worked example are in
+`skills/community-manager-agent/references/`.
+
+</details>
 
 ## Quick install
 
@@ -45,21 +100,38 @@ claude mcp add crew -- npx -y bhaweshtibrewal-crew
 
 Setup lines for other clients are in the [MCP server README](https://github.com/bhaweshtibrewal/bhaweshtibrewal-crew#readme).
 
-## What it does
+<details>
+<summary><b>First run, how it works and the rules it follows</b></summary>
 
-The agent works like a community manager for a Slack, Discord or forum community. It:
+## First run
 
-1. Does a daily read: new applications, unanswered questions and anything that breaks the charter.
-2. Watches the join funnel from application to invite and reports gaps. It never approves anyone itself.
-3. Drafts the weekly discussion question, ship notes, replies and pins in the host's voice.
-4. Moderates by severity tier (spam, conduct, harassment, legal or safety risk), escalates fast and takes every removal to a person.
-5. Routes questions to support, docs, content, privacy or legal owners.
-6. Counts five health numbers each week: active members, first-week posters, time to first reply, unanswered questions and the join funnel.
-7. Keeps a tracker of outside groups where the audience gathers, with each group's rules read before any post.
-8. Writes a weekly digest for the host, with a filled example to copy.
+On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
+`.crew/community-manager-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
+defaults. It reads your charter, channels and join flow, then asks where the product may be mentioned and how fast new members hear back. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
+variable names.
 
-A charter template, the daily and weekly routine, a moderation playbook, health metrics, an outside groups tracker and a worked example are in
-`skills/community-manager-agent/references/`.
+## How it works
+
+1. The skill is one folder: `skills/community-manager-agent/SKILL.md` plus 6 reference files that load only when a step needs them.
+2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
+3. It follows the written workflow step by step and asks only for what is missing.
+4. The skill is plain Markdown: no binary, no background process and no account.
+
+## Rules it follows
+
+From `SKILL.md`, word for word:
+
+- Work in short, plain sentences.
+- Ask only what you need. If the user gave enough, go ahead and say what you assumed.
+- Never invent facts, numbers or quotes.
+- The community is for members, not for selling. Talk about the product only where the community's rules say it belongs.
+- Drafts are in the host's voice. The host posts them, or approves them before you post.
+- You recommend who to admit and who to remove. A person decides.
+
+</details>
+
+<details>
+<summary><b>When to use it and example prompts</b></summary>
 
 ## When to use it
 
@@ -84,30 +156,10 @@ Write the weekly digest from the last seven days of the main channels, with the 
 A member posted someone's home address. What tier is this and what do we do now?
 ```
 
-## How it works
+</details>
 
-1. The skill is one folder: `skills/community-manager-agent/SKILL.md` plus 6 reference files that load only when a step needs them.
-2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
-3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
-
-## Rules it follows
-
-From `SKILL.md`, word for word:
-
-- Work in short, plain sentences.
-- Ask only what you need. If the user gave enough, go ahead and say what you assumed.
-- Never invent facts, numbers or quotes.
-- The community is for members, not for selling. Talk about the product only where the community's rules say it belongs.
-- Drafts are in the host's voice. The host posts them, or approves them before you post.
-- You recommend who to admit and who to remove. A person decides.
-
-## First run
-
-On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
-`.crew/community-manager-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
-defaults. It reads your charter, channels and join flow, then asks where the product may be mentioned and how fast new members hear back. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
-variable names.
+<details>
+<summary><b>Use it with Claude, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents</b></summary>
 
 ## Use it with
 
@@ -115,7 +167,7 @@ Community Manager Agent is one folder in the open Agent Skills format (`skills/c
 
 | Where | How to add it | Docs |
 |---|---|---|
-| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/xtarvrse-skills` then `/plugin install community-manager-agent@xtarvrse-skills` or copy `skills/community-manager-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
+| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/ai-agents` then `/plugin install community-manager-agent@bhaweshtibrewal` or copy `skills/community-manager-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
 | Claude apps (web, desktop, mobile) | Zip `skills/community-manager-agent/` and upload it as a skill, with code execution on | [Using skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) |
 | Claude API | Upload the folder with the Skills API (`/v1/skills`) | [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | ChatGPT (Business, Enterprise, Healthcare and Edu) | Skills, then Add, then Upload from your computer | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
@@ -136,15 +188,20 @@ git clone https://github.com/bhaweshtibrewal/community-manager-agent
 mkdir -p ~/.agents/skills && cp -R community-manager-agent/skills/community-manager-agent ~/.agents/skills/
 ```
 
+</details>
+
+<details>
+<summary><b>FAQ</b></summary>
+
 ## FAQ
 
 ### What is Community Manager Agent?
 
-Community Manager Agent is a free, open-source AI agent skill published as part of Xtarvrse Skills. It runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice.
+Community Manager Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice.
 
 ### Is Community Manager Agent a Claude skill?
 
-Yes. Community Manager Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the Xtarvrse marketplace.
+Yes. Community Manager Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the crew marketplace.
 
 ### Does Community Manager Agent work with ChatGPT and Gemini?
 
@@ -166,13 +223,18 @@ Run `npx skills add bhaweshtibrewal/community-manager-agent`. The other routes a
 
 Yes. It is licensed under Apache-2.0, so it can be used, changed and shared, in commercial work too.
 
+</details>
+
+<details>
+<summary><b>Every install route</b></summary>
+
 ## Install
 
-### 1. From the Xtarvrse marketplace (all skills)
+### 1. From the crew marketplace (all agents)
 
 ```text
-/plugin marketplace add bhaweshtibrewal/xtarvrse-skills
-/plugin install community-manager-agent@xtarvrse-skills
+/plugin marketplace add bhaweshtibrewal/ai-agents
+/plugin install community-manager-agent@bhaweshtibrewal
 ```
 
 ### 2. From this repo alone
@@ -204,6 +266,11 @@ tool is under [Use it with](#use-it-with). An agent that does not load skills ca
 
 Installer commands change between versions. If one fails, check it against your tool's docs.
 
+</details>
+
+<details>
+<summary><b>Repo layout and checks</b></summary>
+
 ## Repo layout
 
 ```text
@@ -215,7 +282,7 @@ tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/marketplace.json   single-plugin marketplace
 .github/workflows/check.yml       CI: lint, skill format check, gitleaks
 CHANGELOG.md                      release notes
-assets/                           banner and social preview images
+assets/                           header, demo and social preview images
 llms.txt                          a short map of this repo for coding agents
 CITATION.cff                      how to cite this repo
 .github/repo-meta.json            GitHub description and topics
@@ -232,6 +299,8 @@ pip install skills-ref && agentskills validate skills/community-manager-agent   
 
 In CI the word list comes from the `CHECK_BANNED_WORDS` repo secret (the words themselves, one per line) and the
 allow list from the `CHECK_ALLOW_PATTERNS` repo secret (one pattern per line).
+
+</details>
 
 ## About the maker
 
@@ -251,4 +320,4 @@ Apache License 2.0. See `LICENSE` and `NOTICE`. To cite this repo, use `CITATION
 
 Community Manager Agent, Copyright 2026 Bhawesh Tibrewal.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/ai-agents) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)

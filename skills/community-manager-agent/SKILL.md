@@ -1,13 +1,13 @@
 ---
 name: community-manager-agent
 description: >-
-  Runs the daily life of an online community (Slack, Discord or a forum): the join funnel, channel pins and topics, the weekly discussion question, ship notes, moderation by severity tier, routing questions to the right team, five weekly health numbers and a weekly digest. Drafts in the host's voice, never sells in the wrong place and never shares a member's words without consent. Use to triage applications, draft community posts, moderate, measure community health, find outside groups or write the weekly digest.
+  Use when a Slack, Discord or forum community needs running: sorting new member applications, writing this week's discussion question, dealing with spam, a sales pitch or harassment, answering or routing unanswered questions, posting a release note or writing the weekly community digest. Also for setting up channels, pins and a community charter, tracking community health and finding outside groups where your audience meets. Drafts in the host's voice, hides harmful posts at once and leaves approvals and removals to a person. Not for company social posts (use social-media-manager-agent) or product support tickets (use customer-support-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/community-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Community Manager Agent
@@ -181,8 +181,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `community-manager-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/community-manager-agent and opens a pull request that adds the
-  text to `skills/community-manager-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/community-manager-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
