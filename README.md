@@ -19,30 +19,9 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 </div>
 
-**Community Manager Agent** is a free, open-source AI agent skill. It runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Community Manager Agent** is a free, open-source AI agent skill. It takes your own posts out of a community and shows who is left and which questions got no answer. It also runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
-
-<h3>Takes you out of the room and shows who is left</h3>
-
-Your own posts make a quiet community look busy. The script removes the host and counts what members do for each other. This is
-a captured run on `examples/log.csv`, six invented weeks:
-
-```text
-$ python3 community_pulse.py log.csv --host mira --today 2027-02-14
-week  from        people  new  posts  yours  between members  no answer in 24 h
-   1  04 Jan 27        6    6     13    31%                1                  0
-   2  11 Jan 27        6    1      9    33%                0                  1
-   3  18 Jan 27        4    0      7    43%                0                  1
-   4  25 Jan 27        4    2      9    11%                3                  0
-   5  01 Feb 27        5    1      8    12%                2                  0
-   6  08 Feb 27        5    0      8    12%                3                  0
-1 member(s) asked something, got no answer and have not posted since
-still no answer: how do you count tips? (a member's post: answer it today)
-Above the stop rule. Look at the week with the most answers between members and do that again.
-```
-
-Around it: a 30-day plan for the first 50 members, invitation texts, 30 question shapes and stop rules for week 6.
 
 <h3>The right first move for each problem</h3>
 
@@ -80,6 +59,27 @@ It follows each application to an invite and reports the ones that got stuck or 
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
+
+### Takes you out of the room and shows who is left
+
+Your own posts make a quiet community look busy. The script removes the host and counts what members do for each other. This is
+a captured run on `examples/log.csv`, six invented weeks:
+
+```text
+$ python3 community_pulse.py log.csv --host mira --today 2027-02-14
+week  from        people  new  posts  yours  between members  no answer in 24 h
+   1  04 Jan 27        6    6     13    31%                1                  0
+   2  11 Jan 27        6    1      9    33%                0                  1
+   3  18 Jan 27        4    0      7    43%                0                  1
+   4  25 Jan 27        4    2      9    11%                3                  0
+   5  01 Feb 27        5    1      8    12%                2                  0
+   6  08 Feb 27        5    0      8    12%                3                  0
+1 member(s) asked something, got no answer and have not posted since
+still no answer: how do you count tips? (a member's post: answer it today)
+Above the stop rule. Look at the week with the most answers between members and do that again.
+```
+
+Around it: a 30-day plan for the first 50 members, invitation texts, 30 question shapes and stop rules for week 6.
 
 It starts a community from nothing (`references/first-50-members.md`), counts what is left without the host (`scripts/community_pulse.py`, standard library only) and then runs it. It:
 
@@ -218,7 +218,7 @@ mkdir -p ~/.agents/skills && cp -R community-manager-agent/skills/community-mana
 
 ### What is Community Manager Agent?
 
-Community Manager Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice.
+Community Manager Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It takes your own posts out of a community and shows who is left and which questions got no answer. It also runs an online community day to day: join funnel, weekly question, ship notes, moderation, routing and a weekly digest, in the host's voice.
 
 ### Is Community Manager Agent a Claude skill?
 
