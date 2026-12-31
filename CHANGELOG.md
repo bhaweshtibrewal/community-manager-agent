@@ -2,6 +2,12 @@
 
 All notable changes to Community Manager Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- The page has a new title: "Community Manager: wake up a quiet community, one good question at a time". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.0
 
 - New `references/first-50-members.md`: the test before you open, four invitation texts, 30 days by day, what to do when nobody answers, 30 question shapes with an example each, stop rules and a closing text.
