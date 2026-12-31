@@ -1,6 +1,6 @@
 # Community Manager Agent
 
-> Community Manager Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It runs the daily life of an online community (Slack, Discord or a forum): the join funnel, channel pins and topics, the weekly discussion question, ship notes, moderation by severity tier, routing questions to the right. Free under Apache-2.0.
+> Community Manager Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. See who is left in your community when you take your own posts out. Includes a script that takes the host out of the log and shows if members talk to each other. Drafts in the host's voice and leaves approvals and removals to a person. Free under Apache-2.0.
 
 Community Manager Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/community-manager-agent. Apache-2.0. See NOTICE.
