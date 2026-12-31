@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Community Manager Agent: Run an online community day to day in the host's voice. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Community Manager Agent: See who is left in your community when you take your own posts out. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Community Manager Agent: AI agent skill for Claude, ChatGPT and Gemini
 
-<h3>The community manager that acts on trouble fast and leaves every removal to you.</h3>
+<h3>See who is left in your community when you take your own posts out.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a member's home address is posted, then it is hidden, saved as evidence and with the host in 20 minutes." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of community_pulse.py on six invented weeks: the members left each week without the host, their answers to each other and one open question." width="100%"></picture></p>
 
 </div>
 
@@ -23,9 +23,17 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
+<h3>Invitations written one by one</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Invitations written one by one: quoted from the worked example" width="470">
+
+Each says why this person, who else comes and when it starts. Never a bulk post.
+
+<br clear="all">
+
 <h3>The right first move for each problem</h3>
 
-<img align="right" src="assets/row-1.svg" alt="The right first move for each problem: quoted from the worked example" width="470">
+<img align="right" src="assets/row-2.svg" alt="The right first move for each problem: quoted from the worked example" width="470">
 
 Spam, rudeness, threats and legal risk each have their own first move and their own person to tell.
 
@@ -33,25 +41,9 @@ Spam, rudeness, threats and legal risk each have their own first move and their 
 
 <h3>Questions people want to answer</h3>
 
-<img align="right" src="assets/row-2.svg" alt="Questions people want to answer: quoted from the worked example" width="470">
+<img align="right" src="assets/row-3.svg" alt="Questions people want to answer: quoted from the worked example" width="470">
 
 The weekly question asks members about their own work and never leads to your product.
-
-<br clear="all">
-
-<h3>Know if the community is healthy</h3>
-
-<img align="right" src="assets/row-3.svg" alt="Know if the community is healthy: quoted from the worked example" width="470">
-
-Five numbers a week with last week beside them, for the host only.
-
-<br clear="all">
-
-<h3>Nobody gets lost on the way in</h3>
-
-<img align="right" src="assets/row-4.svg" alt="Nobody gets lost on the way in: quoted from the worked example" width="470">
-
-It follows each application to an invite and reports the ones that got stuck or went out twice.
 
 <br clear="all">
 
@@ -94,6 +86,20 @@ It starts a community from nothing (`references/first-50-members.md`), counts wh
 
 A charter template, the daily and weekly routine, a moderation playbook, health metrics, an outside groups tracker and a worked example are in
 `skills/community-manager-agent/references/`.
+
+</details>
+
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
+
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/community-manager-agent
+cd community-manager-agent/examples
+python3 ../skills/community-manager-agent/scripts/community_pulse.py log.csv --host mira --today 2027-02-14
+```
 
 </details>
 
