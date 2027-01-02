@@ -2,6 +2,12 @@
 
 All notable changes to Community Manager Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.3
+
+- Fixed: with two names after `--host` a reply from one host to the other counted as an answer, so a post that no member answered
+  was missing from the list.
+- Fixed: when one of two names after `--host` was misspelled, that host was counted as a member without a word. The script names it now.
+
 ## v0.5.2
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

@@ -78,3 +78,24 @@ def test_names_are_never_printed_and_the_shown_run_is_real():
 def test_a_wrong_host_name_is_noticed():
     r = run(HEAD + "2027-01-04T09:00,a,q\n")
     assert "Check the name after --host" in r.stdout
+
+
+def two_hosts(text, hosts):
+    with tempfile.TemporaryDirectory() as tmp:
+        p = pathlib.Path(tmp) / "log.csv"
+        p.write_text(HEAD + text, encoding="utf-8")
+        return subprocess.run([sys.executable, "-I", str(SCRIPT), str(p), "--host", hosts], capture_output=True, text=True, timeout=60).stdout
+
+
+def test_a_host_who_answers_another_host_is_no_answer():
+    log = "2027-01-04T09:00,mira,hello\n2027-01-04T10:00,jonas,hello\n2027-01-08T10:00,a,other\n"
+    out = two_hosts(log, "mira,jonas")
+    assert "still no answer: hello (your post)" in out and out.splitlines()[1].split("(")[0].split()[-1] == "1", out
+    out = two_hosts(log + "2027-01-04T11:00,b,hello\n", "mira,jonas")
+    assert "still no answer: hello" not in out, out
+
+
+def test_one_wrong_name_of_two_is_noticed():
+    log = "2027-01-04T09:00,mira,hello\n2027-01-04T10:00,jonas,hello\n"
+    assert "note: no post by jonass in this log. Check the name after --host." in two_hosts(log, "mira,jonass")
+    assert "note" not in two_hosts(log, "Mira, jonas")

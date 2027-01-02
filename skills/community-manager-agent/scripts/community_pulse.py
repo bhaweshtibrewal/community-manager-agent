@@ -84,7 +84,7 @@ def pulse(rows, hosts, today=None):
                 seen.add(member)
                 w["new"] += 1
         if member != opener["by"]:
-            if opener["answer"] is None:
+            if opener["answer"] is None and not (member in hosts and opener["by"] in hosts):  # two hosts are no answer
                 opener["answer"] = moment
             if member not in hosts and opener["by"] not in hosts:
                 w["between"] += 1
@@ -136,8 +136,11 @@ def main(argv=None):
         if a.min_posters < 1 or a.decide_week < 2:
             raise BadLog("--min-posters must be 1 or more and --decide-week 2 or more")
         rows = read_log(a.log)
-        if not hosts & {r[2] for r in rows}:
+        absent = hosts - {r[2] for r in rows}
+        if absent == hosts:
             print("note: no post by the host in this log. Check the name after --host.")
+        elif absent:
+            print(f"note: no post by {', '.join(sorted(absent))} in this log. Check the name after --host.")
         weeks, silent = pulse(rows, hosts, parse_when(a.today)[0] if a.today else None)
     except BadLog as e:
         print(f"community_pulse: {e}", file=sys.stderr)
