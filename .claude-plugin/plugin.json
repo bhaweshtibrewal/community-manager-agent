@@ -1,7 +1,7 @@
 {
   "name": "community-manager-agent",
   "description": "Use when a community has to start, wake up or run: getting the first 50 members into an empty Slack, Discord, WhatsApp group or forum, what to do when nobody answers, whether to close it, this week's discussion question, sorting new member applications, dealing with spam, a sales pitch or harassment, answering or routing unanswered questions, posting a release note or writing the weekly community digest. Also for channels, pins and a community charter, community health and outside groups where your audience meets. Includes a script that takes the host out of the log and shows if members talk to each other. Drafts in the host's voice and leaves approvals and removals to a person. Not for company social posts (use social-media-manager-agent) or product support tickets (use customer-support-agent).",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "author": {
     "name": "Bhawesh Tibrewal"
   },
